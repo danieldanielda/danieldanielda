@@ -6,8 +6,8 @@ Most of the past year went into one production service: a retrieval layer with B
 
 I also delivered a multi-agent research pipeline on contract. That work is under NDA, so the public version here is rebuilt from scratch on synthetic data.
 
-MSc in Applied Mathematics and Computer Science, MIPT. Moscow, open to relocation.
+MSc in Applied Mathematics and Computer Science, MIPT. Moscow.
 
 Python, FastAPI, PostgreSQL, Docker, ChromaDB, CrewAI, LangGraph, Langfuse, n8n
 
-daniel.lyulya@gmail.com · [LinkedIn](https://www.linkedin.com/in/daniel-lyulya)
+· [LinkedIn](https://www.linkedin.com/in/daniel-lyulya)
